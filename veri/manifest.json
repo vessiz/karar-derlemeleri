@@ -256,13 +256,13 @@
     {
       "alan": "Aile ve miras hukuku",
       "baslik": "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar",
-      "bayt": 1707391,
+      "bayt": 1708717,
       "dosya": "kararlar/mal-rejimi.jsonl.gz",
       "kayit": 2570,
       "kod": "mal-rejimi",
       "md": "md/mal-rejimi/",
       "sayfa": 1945,
-      "sha256": "d66346b0ba18a0d1bc2a293d09354f514fc704e5be5c9280fe89ed97afc2e1e2",
+      "sha256": "d4be93587c6fb7ac643674d718d3cd659ebccb4fb7f01235eb866d59bc5eec6b",
       "surum": "V2"
     },
     {
@@ -532,37 +532,37 @@
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Eser Sözleşmesine İlişkin Emsal Kararlar",
-      "bayt": 4477211,
+      "bayt": 4479820,
       "dosya": "kararlar/eser.jsonl.gz",
       "kayit": 4947,
       "kod": "eser",
       "md": "md/eser/",
       "sayfa": 4257,
-      "sha256": "4453a16d8f9a5eb972abbcc3e9cea15d7000bde0a0e28eacf5fab2a77d34c4a9",
+      "sha256": "56a076209dc9895efb3bf052b5433ee81c4a2ecc05a55f46da60eeef1f2e2f3e",
       "surum": null
     },
     {
       "alan": "Borçlar ve sözleşmeler",
       "baslik": "Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar",
-      "bayt": 3340498,
+      "bayt": 3342507,
       "dosya": "kararlar/tasinir-satis.jsonl.gz",
       "kayit": 3260,
       "kod": "tasinir-satis",
       "md": "md/tasinir-satis/",
       "sayfa": 3152,
-      "sha256": "27fde42f4f69167003ea8314ab80a60a292dbb9a14cd1327245b61a3929d9c26",
+      "sha256": "c40d5794dc35f5a9654917e9d545a0556d229cc83ec138ef4c15080a8a731fb1",
       "surum": null
     },
     {
       "alan": "Arabuluculuk ve tahkim",
       "baslik": "İhtiyari Arabuluculuğa İlişkin Emsal Kararlar",
-      "bayt": 708696,
+      "bayt": 709249,
       "dosya": "kararlar/ihtiyari-arabuluculuk.jsonl.gz",
       "kayit": 978,
       "kod": "ihtiyari-arabuluculuk",
       "md": "md/ihtiyari-arabuluculuk/",
       "sayfa": 796,
-      "sha256": "335148b0ba49b008261b11bc0e9dce09d2669aeb25548ecbde07d8a001b579af",
+      "sha256": "59255492c4223333dbff530574d3211bd32a1ecc688677e14bb3cb0c2615c701",
       "surum": null
     }
   ],

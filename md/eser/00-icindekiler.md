@@ -8,7 +8,7 @@ sayfa: 4257
 karar_sayisi: 4947
 dosya_sayisi: 429
 kaynak_pdf: "https://drive.google.com/file/d/1AdjGy_4nSrFb9_RCZll9DD83jGJ22FqH/view"
-paylasim: "https://x.com/hakandimdik/status/0"
+paylasim: "https://x.com/hakandimdik/status/2127430492542960010"
 surum_tarihi: "2026-11-30"
 dogrulama: "bilinmiyor"
 durum: "guncel"
