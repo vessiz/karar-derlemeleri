@@ -256,14 +256,14 @@
     {
       "alan": "Aile ve miras hukuku",
       "baslik": "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar",
-      "bayt": 1283904,
+      "bayt": 1707391,
       "dosya": "kararlar/mal-rejimi.jsonl.gz",
-      "kayit": 3757,
+      "kayit": 2570,
       "kod": "mal-rejimi",
       "md": "md/mal-rejimi/",
-      "sayfa": 1345,
-      "sha256": "208868aaf0f4c8c3389b98905d7bcbbca8ce71d192688b86ba3238d9fa8cd2fa",
-      "surum": null
+      "sayfa": 1945,
+      "sha256": "d66346b0ba18a0d1bc2a293d09354f514fc704e5be5c9280fe89ed97afc2e1e2",
+      "surum": "V2"
     },
     {
       "alan": "Aile ve miras hukuku",
@@ -528,6 +528,42 @@
       "sayfa": 4882,
       "sha256": "cb62f20f311021c5b599b5c7671e1ee2e02eb36613e6c210bb988fa5ff409d5e",
       "surum": "V3"
+    },
+    {
+      "alan": "Borçlar ve sözleşmeler",
+      "baslik": "Eser Sözleşmesine İlişkin Emsal Kararlar",
+      "bayt": 4477211,
+      "dosya": "kararlar/eser.jsonl.gz",
+      "kayit": 4947,
+      "kod": "eser",
+      "md": "md/eser/",
+      "sayfa": 4257,
+      "sha256": "4453a16d8f9a5eb972abbcc3e9cea15d7000bde0a0e28eacf5fab2a77d34c4a9",
+      "surum": null
+    },
+    {
+      "alan": "Borçlar ve sözleşmeler",
+      "baslik": "Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar",
+      "bayt": 3340498,
+      "dosya": "kararlar/tasinir-satis.jsonl.gz",
+      "kayit": 3260,
+      "kod": "tasinir-satis",
+      "md": "md/tasinir-satis/",
+      "sayfa": 3152,
+      "sha256": "27fde42f4f69167003ea8314ab80a60a292dbb9a14cd1327245b61a3929d9c26",
+      "surum": null
+    },
+    {
+      "alan": "Arabuluculuk ve tahkim",
+      "baslik": "İhtiyari Arabuluculuğa İlişkin Emsal Kararlar",
+      "bayt": 708696,
+      "dosya": "kararlar/ihtiyari-arabuluculuk.jsonl.gz",
+      "kayit": 978,
+      "kod": "ihtiyari-arabuluculuk",
+      "md": "md/ihtiyari-arabuluculuk/",
+      "sayfa": 796,
+      "sha256": "335148b0ba49b008261b11bc0e9dce09d2669aeb25548ecbde07d8a001b579af",
+      "surum": null
     }
   ],
   "derleyen": "Av. Hakan Dimdik",
@@ -535,10 +571,10 @@
   "sema": 1,
   "surum": "2026.11.30",
   "toplam": {
-    "derleme": 44,
-    "farkli_metin": 148318,
-    "kayit": 190047,
-    "metinli": 188782
+    "derleme": 47,
+    "farkli_metin": 154940,
+    "kayit": 198045,
+    "metinli": 196780
   },
   "uyari": "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 }

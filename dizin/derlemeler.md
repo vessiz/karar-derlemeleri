@@ -96,6 +96,39 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 04 §4. SÖZLEŞMEYE AYKIRILIĞIN SONUÇLARI — 3 karar
 - 05 §5. CISG UYUŞMAZLIKLARINDA TAHKİM — 2 karar
 
+### Eser Sözleşmesine İlişkin Emsal Kararlar — [md/eser/](../md/eser/00-icindekiler.md)
+4.257 s. · 4.947 karar · 429 dosya · 15,7 MB · sürüm: –
+- 01 §1. ESER SÖZLEŞMESİNİN GENEL HÜKÜMLERİ — 223 karar
+- 02 §2. ESER SÖZLEŞMESİNİ SATIŞ SÖZLEŞMESİNDEN AYIRMA — 164 karar
+- 03 §3. YÜKLENİCİNİN BORÇLARI — 347 karar
+- 04 §4. YÜKLENİCİNİN AYIPTAN SORUMLULUĞU — 744 karar
+- 05 §5. İŞ SAHİBİNİN BORÇLARI — 672 karar
+- 06 §6. HASAR — 2 karar
+- 07 §7. SÖZLEŞMENİN SONA ERMESİ — 234 karar
+- 08 §8. İNŞAAT ESER SÖZLEŞMELERİ — 289 karar
+- 09 §9. ÖZEL ESER SÖZLEŞMESİ TÜRLERİ — 503 karar
+- 10 §10. İKİ TACİR ARASINDA SÜREKLİ ESER SÖZLEŞMESİ VE ÇERÇEVE SÖZLEŞME — 184 karar
+- 11 §11. ALT YÜKLENİCİ VE ÜÇÜNCÜ KİŞİLER — 267 karar
+- 12 §12. KAMU İHALE SÖZLEŞMELERİ (4735 SAYILI KANUN) — 165 karar
+- 13 §13. SÖZLEŞME HAZIRLANIRKEN DİKKAT EDİLMESİ GEREKEN HUSUSLAR — 837 karar
+- 14 §14. YARGILAMA — 316 karar
+
+### Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar — [md/tasinir-satis/](../md/tasinir-satis/00-icindekiler.md)
+3.152 s. · 3.260 karar · 330 dosya · 11,8 MB · sürüm: –
+- 01 §1. SATIŞ SÖZLEŞMESİNİN GENEL HÜKÜMLERİ — 191 karar
+- 02 §2. ZAPTTAN SORUMLULUK — 51 karar
+- 03 §3. AYIPTAN SORUMLULUK — 772 karar
+- 04 §4. MOTORLU ARAÇ SATIŞI — 388 karar
+- 05 §5. GEMİ, YAT, TEKNE VE HAVA ARACI SATIŞI — 46 karar
+- 06 §6. MAKİNE SATIŞI — 193 karar
+- 07 §7. DİĞER TAŞINIR SATIŞLARI — 417 karar
+- 08 §8. SATIŞIN ÖZEL TÜRLERİ — 118 karar
+- 09 §9. SATIŞ SÖZLEŞMESİNDEN DÖNME — 95 karar
+- 10 §10. TACİRLER ARASI SATIŞ — 281 karar
+- 11 §11. SÜREKLİ SATIŞ VE ÇERÇEVE SÖZLEŞMELER — 110 karar
+- 12 §12. SATIŞ SÖZLEŞMESİ HAZIRLANIRKEN DİKKAT EDİLMESİ GEREKEN HUSUSLAR — 277 karar
+- 13 §13. YARGILAMA — 321 karar
+
 ## Taşınmaz ve eşya hukuku
 
 ### Tapu Tescil Davalarına İlişkin Emsal Kararlar — [md/tapu-tescil/](../md/tapu-tescil/00-icindekiler.md)
@@ -265,18 +298,18 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. YABANCI MAHKEME BOŞANMA KARARLARININ TANINMASI VE TENFİZİ — 71 karar
 
 ### Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar — [md/mal-rejimi/](../md/mal-rejimi/00-icindekiler.md)
-1.345 s. · 3.757 karar · 132 dosya · 5,1 MB · sürüm: –
-- 01 §1. GENEL HÜKÜMLER — 1.113 karar
-- 02 §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR — 626 karar
-- 03 §3. KATILMA ALACAĞI — 639 karar
-- 04 §4. DEĞER ARTIŞ PAYI — 151 karar
-- 05 §5. KATKI PAYI ALACAĞI — 346 karar
-- 06 §6. DİĞER MAL REJİMLERİ — 28 karar
-- 07 §7. MİRAS HUKUKU İLE İLİŞKİ VE ÖNCELİK — 268 karar
-- 08 §8. USUL — 451 karar
-- 09 §9. ZAMANAŞIMI — 113 karar
-- 10 §10. TANIMA VE TENFİZ — 22 karar
-
+1.945 s. · 2.570 karar · 183 dosya · 6,6 MB · sürüm: V2
+- 01 §1. GENEL HÜKÜMLER VE MAL REJİMİNİN SONA ERMESİ — 381 karar
+- 02 §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR — 503 karar
+- 03 §3. KATILMA ALACAĞI — 168 karar
+- 04 §4. DEĞER ARTIŞ PAYI — 93 karar
+- 05 §5. KATKI PAYI ALACAĞI (MAL AYRILIĞI DÖNEMİ) — 125 karar
+- 06 §6. DİĞER MAL REJİMLERİ — 15 karar
+- 07 §7. ŞİRKETLER VE ŞİRKET HİSSELERİ — 543 karar
+- 08 §8. YURT DIŞINDAKİ VARLIKLAR VE YABANCI UNSURLU UYUŞMAZLIKLAR — 205 karar
+- 09 §9. ÖLÜM VE MİRAS İLE İLİŞKİ — 64 karar
+- 10 §10. USUL HÜKÜMLERİ — 433 karar
+- 11 §11. ZAMANAŞIMI — 40 karar
 ### Miras Hukukuna İlişkin Emsal Kararlar — [md/miras/](../md/miras/00-icindekiler.md)
 3.253 s. · 7.713 karar · 320 dosya · 11,8 MB · sürüm: V2
 - 01 §1. MİRASÇILIK VE MİRASIN GEÇİŞİ — 504 karar
@@ -483,3 +516,14 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 10 §10. YABANCI HAKEM KARARLARININ TANINMASI VE TENFİZİ — 509 karar
 - 11 §11. ARABULUCULUK İLE İLİŞKİ, YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ — 315 karar
 - 12 §12. ANAYASA MAHKEMESİ: HAK ARAMA ÖZGÜRLÜĞÜ VE MAHKEMEYE ERİŞİM — 48 karar
+
+### İhtiyari Arabuluculuğa İlişkin Emsal Kararlar — [md/ihtiyari-arabuluculuk/](../md/ihtiyari-arabuluculuk/00-icindekiler.md)
+796 s. · 978 karar · 89 dosya · 2,6 MB · sürüm: –
+- 01 §1. İHTİYARİ ARABULUCULUĞUN GENEL ESASLARI — 127 karar
+- 02 §2. ARABULUCULUK SÜRECİ — 135 karar
+- 03 §3. ANLAŞMA BELGESİ VE İCRA EDİLEBİLİRLİK — 119 karar
+- 04 §4. ANLAŞMA BELGESİNİN İPTALİ — 158 karar
+- 05 §5. UYUŞMAZLIK TÜRLERİNE GÖRE İHTİYARİ ARABULUCULUK — 146 karar
+- 06 §6. ÜCRET VE MASRAFLAR — 193 karar
+- 07 §7. DAVA ŞARTI ARABULUCULUKLA KESİŞEN SORUNLAR — 43 karar
+- 08 §8. YARGILAMA — 57 karar
