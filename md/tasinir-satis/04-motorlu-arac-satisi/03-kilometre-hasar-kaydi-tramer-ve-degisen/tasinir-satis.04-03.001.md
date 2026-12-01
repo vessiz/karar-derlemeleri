@@ -11,7 +11,7 @@ parca: "1/7"
 sira: "1132-1145"
 karar_sayisi: 14
 sonraki: "tasinir-satis.04-03.002.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

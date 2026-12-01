@@ -11,7 +11,7 @@ parca: "2/2"
 sira: "882-884"
 karar_sayisi: 3
 onceki: "mal-rejimi.02-09.001.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

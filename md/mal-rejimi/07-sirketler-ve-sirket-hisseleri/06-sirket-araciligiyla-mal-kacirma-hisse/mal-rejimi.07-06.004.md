@@ -12,7 +12,7 @@ sira: "1554-1569"
 karar_sayisi: 16
 onceki: "mal-rejimi.07-06.003.md"
 sonraki: "mal-rejimi.07-06.005.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

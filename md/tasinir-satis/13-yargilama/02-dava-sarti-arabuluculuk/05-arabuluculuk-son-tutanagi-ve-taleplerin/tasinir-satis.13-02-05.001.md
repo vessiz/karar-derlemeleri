@@ -12,7 +12,7 @@ parca: "1/3"
 sira: "3110-3128"
 karar_sayisi: 19
 sonraki: "tasinir-satis.13-02-05.002.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

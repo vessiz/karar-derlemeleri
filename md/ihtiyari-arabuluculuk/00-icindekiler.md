@@ -7,7 +7,7 @@ alan: "Arabuluculuk ve tahkim"
 sayfa: 796
 karar_sayisi: 978
 dosya_sayisi: 89
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1xNoifGnBD86KrSKJ4TOJM_al5p0CgLjE/view"
 paylasim: "https://x.com/hakandimdik/status/0"
 surum_tarihi: "2026-11-30"
 dogrulama: "bilinmiyor"

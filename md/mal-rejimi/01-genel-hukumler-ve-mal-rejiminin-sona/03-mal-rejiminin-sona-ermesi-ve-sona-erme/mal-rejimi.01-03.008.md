@@ -11,7 +11,7 @@ parca: "8/8"
 sira: "289-301"
 karar_sayisi: 13
 onceki: "mal-rejimi.01-03.007.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

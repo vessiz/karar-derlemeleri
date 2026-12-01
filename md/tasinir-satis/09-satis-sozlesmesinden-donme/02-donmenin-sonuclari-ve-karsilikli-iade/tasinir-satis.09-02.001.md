@@ -11,7 +11,7 @@ parca: "1/4"
 sira: "2227-2242"
 karar_sayisi: 16
 sonraki: "tasinir-satis.09-02.002.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

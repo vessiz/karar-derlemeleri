@@ -12,7 +12,7 @@ sira: "4730-4744"
 karar_sayisi: 15
 onceki: "eser.14-03.001.md"
 sonraki: "eser.14-03.003.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1AdjGy_4nSrFb9_RCZll9DD83jGJ22FqH/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

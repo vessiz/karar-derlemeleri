@@ -12,7 +12,7 @@ sira: "205-219"
 karar_sayisi: 15
 onceki: "tasinir-satis.02-01.001.md"
 sonraki: "tasinir-satis.02-01.003.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

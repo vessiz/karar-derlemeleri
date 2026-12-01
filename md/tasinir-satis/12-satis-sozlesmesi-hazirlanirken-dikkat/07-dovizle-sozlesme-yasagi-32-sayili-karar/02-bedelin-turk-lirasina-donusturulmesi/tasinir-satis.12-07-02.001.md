@@ -11,7 +11,7 @@ bolum: "12-07-02"
 parca: "1/1"
 sira: "2855-2865"
 karar_sayisi: 11
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

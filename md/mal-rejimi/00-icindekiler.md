@@ -7,7 +7,7 @@ alan: "Aile ve miras hukuku"
 sayfa: 1945
 karar_sayisi: 2570
 dosya_sayisi: 183
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view"
 paylasim: "https://x.com/hakandimdik/status/0"
 surum_tarihi: "2026-11-30"
 dogrulama: "bilinmiyor"

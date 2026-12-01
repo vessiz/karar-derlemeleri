@@ -12,7 +12,7 @@ sira: "59-69"
 karar_sayisi: 11
 onceki: "ihtiyari-arabuluculuk.01-02.001.md"
 sonraki: "ihtiyari-arabuluculuk.01-02.003.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1xNoifGnBD86KrSKJ4TOJM_al5p0CgLjE/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

@@ -12,7 +12,7 @@ sira: "369-377"
 karar_sayisi: 9
 onceki: "ihtiyari-arabuluculuk.03-05.001.md"
 sonraki: "ihtiyari-arabuluculuk.03-05.003.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/1xNoifGnBD86KrSKJ4TOJM_al5p0CgLjE/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

@@ -12,7 +12,7 @@ sira: "2791-2799"
 karar_sayisi: 9
 onceki: "tasinir-satis.12-06.003.md"
 sonraki: "tasinir-satis.12-06.005.md"
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 

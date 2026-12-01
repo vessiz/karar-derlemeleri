@@ -7,7 +7,7 @@ alan: "Borçlar ve sözleşmeler"
 sayfa: 3152
 karar_sayisi: 3260
 dosya_sayisi: 330
-kaynak_pdf: "https://drive.google.com/file/d/YOK/view"
+kaynak_pdf: "https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view"
 paylasim: "https://x.com/hakandimdik/status/0"
 surum_tarihi: "2026-11-30"
 dogrulama: "bilinmiyor"
